@@ -6,3 +6,8 @@ Images](https://www.iith.ac.in/~raji/Cpapers/SLMS.pdf)
 ## 10
 
 - [ ] https://uvacs2102.github.io/docs/roomates.pdf
+
+## 11
+
+- [ ] http://www.kmjn.org/notes/open_access_cacm_articles.html
+- [ ] https://cacm.acm.org/magazines/2018/2/224637-elements-of-the-theory-of-dynamic-networks/fulltext
